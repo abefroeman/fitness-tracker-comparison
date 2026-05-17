@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitbit Charge 4 Alternatives — May 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f5f5f7; color: #1d1d1f; padding: 28px 24px; max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+  .subtitle { font-size: 13px; color: #6e6e73; margin-bottom: 24px; }
+  .legend { display: flex; gap: 16px; margin-bottom: 14px; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #444; }
+  .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .dot-yes { background: #34c759; } .dot-partial { background: #ff9500; } .dot-no { background: #ff3b30; }
+  .table-wrapper { overflow-x: auto; margin-bottom: 32px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 960px; }
+  thead th { background: #1d1d1f; color: #fff; padding: 10px 11px; text-align: left; font-weight: 600; white-space: nowrap; }
+  thead th:first-child { border-radius: 8px 0 0 0; } thead th:last-child { border-radius: 0 8px 0 0; }
+  thead th.ref { background: #3a3a3c; } thead th.winner { background: #1a5c2e; } thead th.whoop-col { background: #5c1a4a; }
+  tbody tr:nth-child(even) { background: #fff; } tbody tr:nth-child(odd) { background: #f5f5f7; } tbody tr:hover { background: #eaf4fd; }
+  td { padding: 9px 11px; border-bottom: 1px solid #e5e5ea; vertical-align: top; }
+  td.feature-name { font-weight: 600; color: #3a3a3c; white-space: nowrap; }
+  .chip { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+  .yes { background: #d1f5d3; color: #1a7f2f; } .partial { background: #fff0d1; color: #a05000; }
+  .no { background: #ffd5d5; color: #c0392b; } .better { background: #d0f0ff; color: #0057a3; }
+  .warn { background: #e5e5ea; color: #555; }
+  .section-title { font-size: 15px; font-weight: 700; margin-bottom: 14px; margin-top: 8px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; margin-bottom: 32px; }
+  .card { background: #fff; border-radius: 12px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); }
+  .card.top-pick { border: 2px solid #34c759; }
+  .card.whoop-card { border: 2px solid #8e44ad; }
+  .card-title { font-size: 14px; font-weight: 700; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid #f0f0f0; }
+  .card-price { font-size: 12px; color: #6e6e73; font-weight: 500; float: right; }
+  .top-pick-label { display: inline-block; background: #34c759; color: #fff; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 8px; margin-left: 6px; vertical-align: middle; text-transform: uppercase; }
+  .whoop-label { display: inline-block; background: #8e44ad; color: #fff; font-size: 10px; font-weight: 700; padding: 1px 7px; border-radius: 8px; margin-left: 6px; vertical-align: middle; text-transform: uppercase; }
+  .pros-cons { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .pro-list, .con-list { list-style: none; }
+  .pro-list li, .con-list li { font-size: 12px; padding: 3px 0; padding-left: 14px; position: relative; line-height: 1.4; color: #3a3a3c; }
+  .pro-list li::before { content: "✓"; position: absolute; left: 0; color: #34c759; font-weight: 700; }
+  .con-list li::before { content: "✗"; position: absolute; left: 0; color: #ff3b30; }
+  .section-header { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; color: #8e8e93; margin-bottom: 4px; }
+  .verdict { background: #fff; border-radius: 12px; padding: 20px 24px; box-shadow: 0 1px 4px rgba(0,0,0,0.08); border-left: 4px solid #007aff; margin-bottom: 24px; }
+  .verdict h2 { font-size: 16px; font-weight: 700; margin-bottom: 10px; color: #007aff; }
+  .verdict p { font-size: 13px; line-height: 1.6; color: #3a3a3c; margin-bottom: 8px; }
+  .verdict p:last-child { margin-bottom: 0; }
+  .winner-badge { display: inline-block; background: #007aff; color: #fff; padding: 2px 10px; border-radius: 10px; font-size: 11px; font-weight: 700; margin-left: 8px; vertical-align: middle; }
+  .whoop-warning { background: #f5eeff; border: 1px solid #8e44ad; border-radius: 8px; padding: 10px 14px; font-size: 12px; color: #4a1a6e; margin-top: 12px; line-height: 1.5; }
+  .footnote { font-size: 11px; color: #8e8e93; margin-top: 10px; }
+</style>
+</head>
+<body>
+
+<h1>Fitbit Charge 4 Alternatives</h1>
+<p class="subtitle">For someone leaving the Fitbit ecosystem — non-Fitbit options including Whoop 5.0 · May 2026</p>
+
+<div class="section-title">Feature Comparison</div>
+<div class="legend">
+  <div class="legend-item"><div class="dot dot-yes"></div> Yes / Full</div>
+  <div class="legend-item"><div class="dot dot-partial"></div> Partial</div>
+  <div class="legend-item"><div class="dot dot-no"></div> No</div>
+</div>
+
+<div class="table-wrapper">
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th class="ref">Fitbit Charge 4<br><span style="font-weight:400;font-size:11px;">Reference</span></th>
+      <th class="winner">Garmin Vivosmart 5<br><span style="font-weight:400;font-size:11px;">~$130</span></th>
+      <th>Amazfit Active 2<br><span style="font-weight:400;font-size:11px;">~$99</span></th>
+      <th>Amazfit Band 7<br><span style="font-weight:400;font-size:11px;">~$50</span></th>
+      <th>Samsung Galaxy Fit 3<br><span style="font-weight:400;font-size:11px;">~$50</span></th>
+      <th>Healbe GoBe3<br><span style="font-weight:400;font-size:11px;">~$165</span></th>
+      <th class="whoop-col">Whoop 5.0<br><span style="font-weight:400;font-size:11px;">$199–$359/yr</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="feature-name">Built-in GPS</td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip no">No (phone GPS)</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip no">No (phone GPS)</span></td>
+      <td><span class="chip no">No (phone GPS)</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No (phone GPS)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Heart Rate (24/7)</td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes (26x/sec)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">ECG</td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip partial">MG model only (Life tier)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Sleep Tracking</td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes (excellent)</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes (best-in-class)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">SpO2</td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip yes">Yes</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Stress Tracking</td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes (EDA)</span></td>
+      <td><span class="chip yes">Yes (real-time)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Recovery Score</td>
+      <td><span class="chip partial">Daily Readiness (Premium)</span></td>
+      <td><span class="chip better">Body Battery (FREE)</span></td>
+      <td><span class="chip partial">Recovery score</span></td>
+      <td><span class="chip partial">PAI score</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip warn">Neuroactivity</span></td>
+      <td><span class="chip yes">Recovery % (core feature)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Hydration Tracking</td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip yes">Yes (bioimpedance)</span></td>
+      <td><span class="chip no">No</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Skin Temp</td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip yes">Yes</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Battery Life</td>
+      <td>~7 days</td>
+      <td>~7 days</td>
+      <td>~7 days</td>
+      <td>~18 days</td>
+      <td>~13 days</td>
+      <td>~3–4 days</td>
+      <td><span class="chip better">~14 days</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Display</td>
+      <td>AMOLED color</td>
+      <td>Mono OLED</td>
+      <td>AMOLED color</td>
+      <td>AMOLED color</td>
+      <td>AMOLED color</td>
+      <td>LED/touch</td>
+      <td><span class="chip no">None (screenless)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Water Resistance</td>
+      <td>5 ATM</td>
+      <td>5 ATM</td>
+      <td>5 ATM</td>
+      <td>5 ATM</td>
+      <td>5 ATM</td>
+      <td>1 ATM (splash only)</td>
+      <td><span class="chip better">10 ATM (100m)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Subscription Required</td>
+      <td><span class="chip partial">Fitbit Premium ~$80/yr</span></td>
+      <td><span class="chip better">None — all free</span></td>
+      <td><span class="chip better">None — all free</span></td>
+      <td><span class="chip better">None — all free</span></td>
+      <td><span class="chip better">None — all free</span></td>
+      <td><span class="chip better">None</span></td>
+      <td><span class="chip no">Required: $199–$359/yr</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Price Model</td>
+      <td>$150 device + optional sub</td>
+      <td>$130 one-time</td>
+      <td>$99 one-time</td>
+      <td>$50 one-time</td>
+      <td>$50 one-time</td>
+      <td>$165 one-time</td>
+      <td><span class="chip no">Sub includes device. No sub = no service.</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">App Quality</td>
+      <td>Google Health (new)</td>
+      <td><span class="chip yes">Garmin Connect (best-in-class)</span></td>
+      <td>Zepp (decent)</td>
+      <td>Zepp (decent)</td>
+      <td>Galaxy Wearable</td>
+      <td>Healbe (basic)</td>
+      <td><span class="chip yes">Whoop App (excellent for athletes)</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Apple Health Sync</td>
+      <td><span class="chip no">No</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip partial">Android-first</span></td>
+      <td><span class="chip yes">Yes</span></td>
+      <td><span class="chip yes">Yes</span></td>
+    </tr>
+    <tr>
+      <td class="feature-name">Best For</td>
+      <td>General fitness</td>
+      <td>Fitbit feel, no paywall</td>
+      <td>Budget GPS tracker</td>
+      <td>Battery life priority</td>
+      <td>Samsung users</td>
+      <td>Hydration focus (caveats)</td>
+      <td>Athletes, recovery-obsessed</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+<div class="section-title">Pros &amp; Cons</div>
+<div class="cards">
+
+  <div class="card top-pick">
+    <div class="card-title">Garmin Vivosmart 5 <span class="top-pick-label">Top Pick</span><span class="card-price">~$130</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>Same slim band feel as Charge 4</li>
+          <li>Body Battery recovery (free)</li>
+          <li>Garmin Connect is gold standard</li>
+          <li>Apple Health sync</li>
+          <li>No subscription ever</li>
+          <li>Swim-safe 5 ATM</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>No built-in GPS</li>
+          <li>Monochrome screen</li>
+          <li>No ECG</li>
+          <li>App has a learning curve</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Amazfit Active 2<span class="card-price">~$99</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>Built-in GPS at this price</li>
+          <li>2,000-nit AMOLED screen</li>
+          <li>160+ sport modes</li>
+          <li>No subscription, offline maps</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>Zepp OS feels clunky</li>
+          <li>HR can read low at intensity</li>
+          <li>Smaller brand ecosystem</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Amazfit Band 7<span class="card-price">~$50</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>18-day battery is exceptional</li>
+          <li>Extraordinary value</li>
+          <li>OLED screen, 120+ sport modes</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>No built-in GPS, no ECG</li>
+          <li>Budget feel in hand</li>
+          <li>Touch sluggish cold/wet</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Samsung Galaxy Fit 3<span class="card-price">~$50</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>13-day battery</li>
+          <li>Bright AMOLED, slim band</li>
+          <li>100+ sport modes, no sub</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>No GPS at all</li>
+          <li>Best with Samsung phones</li>
+          <li>No ECG, limited health depth</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title">Healbe GoBe3<span class="card-price">~$165</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>Unique hydration tracking</li>
+          <li>Auto calorie intake (novel claim)</li>
+          <li>No subscription</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>Calorie accuracy disputed</li>
+          <li>Splash-resistant only (1 ATM)</li>
+          <li>No GPS, short battery</li>
+          <li>Must wear 22hrs/day</li>
+          <li>Niche brand, thin support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="card whoop-card">
+    <div class="card-title">Whoop 5.0 <span class="whoop-label">Athlete Pick</span><span class="card-price">$199–$359/yr</span></div>
+    <div class="pros-cons">
+      <div>
+        <div class="section-header">Pros</div>
+        <ul class="pro-list">
+          <li>Best recovery coaching available</li>
+          <li>14-day battery, screenless</li>
+          <li>10 ATM waterproof</li>
+          <li>Skin temp, HRV depth, Strain score</li>
+          <li>Whoop Age / Healthspan tracking</li>
+          <li>Wear anywhere (wrist, arm, torso)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="section-header">Cons</div>
+        <ul class="con-list">
+          <li>Subscription required — always</li>
+          <li>No screen at all</li>
+          <li>No GPS</li>
+          <li>HR accuracy weaker in HIIT</li>
+          <li>Blood pressure feature has FDA scrutiny</li>
+          <li>Most expensive option here</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="verdict">
+  <h2>Recommendation <span class="winner-badge">Garmin Vivosmart 5</span></h2>
+  <p>For someone coming off a Charge 4 who wants the same low-profile band experience without Fitbit's ecosystem, the <strong>Garmin Vivosmart 5</strong> is the call. It matches the Charge 4 feature for feature — heart rate, sleep, stress, SpO2, swim-safe — with better data depth, no paywall, and Apple Health sync. The only real losses are built-in GPS and the color screen. If she runs without her phone, step up to the <strong>Amazfit Active 2</strong> at $99 — GPS, gorgeous screen, still no subscription.</p>
+  <p><strong>On Whoop 5.0:</strong> This is a fundamentally different product for a different kind of user. It's screenless, subscription-only, and built around one question: <em>how recovered are you today?</em> If she's serious about training and recovery coaching — and doesn't mind paying $199–$359 a year forever — the Whoop platform is genuinely best-in-class for that. But it's not a Charge 4 replacement; it's a lifestyle commitment. Worth mentioning if she's an athlete. Worth skipping if she just wants to count steps and track sleep without friction.</p>
+  <p><strong>On GoBe3:</strong> The hydration tracking concept is unique but the execution is consistently disputed in independent tests. Calorie readings can be off by 2x or more. Hard to recommend over the field.</p>
+  <p class="footnote">Prices approximate as of May 2026. Whoop subscription includes hardware — canceling subscription means losing access to all data and features.</p>
+</div>
+
+</body>
+</html>
